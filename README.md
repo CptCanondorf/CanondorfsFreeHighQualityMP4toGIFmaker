@@ -13,7 +13,7 @@ website that hands it back looking like mush. It all runs on your own PC, offlin
 
 1. Unzip the whole folder somewhere you will find it again. Desktop is fine.
 2. Drag a video onto **Video to GIF.bat**.
-3. The GIF appears right next to the video you dropped.
+3. The GIF appears in the same file that the source video was dragged from. If it was from your desktop, it'll show up on your desktop.
 
 You can drag a bunch of videos on at once and it will do all of them.
 
