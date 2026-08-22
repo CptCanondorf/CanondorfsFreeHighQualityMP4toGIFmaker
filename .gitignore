@@ -1,0 +1,12 @@
+# The binaries ship as release assets, not in the repo
+tools/
+*.exe
+*.zip
+
+# Test output
+*.gif
+*.mp4
+
+# Windows junk
+Thumbs.db
+desktop.ini

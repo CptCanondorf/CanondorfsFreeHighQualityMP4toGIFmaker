@@ -1,0 +1,40 @@
+THIRD-PARTY TOOLS BUNDLED WITH THIS RELEASE
+===========================================
+
+Canondorf's Free High Quality MP4 to GIF
+https://github.com/CptCanondorf/CanondorfsFreeHighQualityMP4toGIFmaker
+
+The two .bat scripts are MIT licensed. See LICENSE.
+
+The two programs in the tools folder were not written by me. They are
+well known open source projects, included unmodified, and they keep
+their own licenses.
+
+
+ffmpeg  (tools\ffmpeg.exe)
+--------------------------
+Version:  8.1.2 full build, compiled by Gyan Doshi
+          "ffmpeg version 8.1.2-full_build-www.gyan.dev"
+          built with --enable-gpl --enable-version3
+          Run "tools\ffmpeg.exe -version" for the full configuration.
+Project:  https://ffmpeg.org
+Source:   https://github.com/FFmpeg/FFmpeg
+Builds:   https://www.gyan.dev/ffmpeg/builds/
+License:  GNU General Public License v3. Full text in FFMPEG-LICENSE.txt.
+          Under the GPL you are entitled to the source code for this
+          binary. It is at the two links above.
+
+
+gifski  (tools\gifski.exe)
+--------------------------
+Version:  1.32.0
+Project:  https://gif.ski
+Source:   https://github.com/ImageOptim/gifski
+License:  GNU Affero General Public License v3.
+          Free for personal and non commercial use. Using gifski inside
+          a for profit product requires a commercial license from the
+          gifski project. See the project page for details.
+
+
+The .bat scripts here just call those two programs one after the other.
+They are separate programs, run as normal command line tools.

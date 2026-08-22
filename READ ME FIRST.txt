@@ -1,0 +1,64 @@
+CANONDORF'S FREE HIGH QUALITY MP4 TO GIF
+========================================
+https://github.com/CptCanondorf/CanondorfsFreeHighQualityMP4toGIFmaker
+
+
+HOW TO USE
+----------
+1. Unzip this WHOLE folder somewhere you'll find it again
+   (Desktop is fine). Don't pull the .bat files out on their
+   own - they need the "tools" folder sitting next to them.
+
+2. Drag a video file onto "Video to GIF.bat".
+   A black window opens, does its thing, and the .gif appears
+   right next to the original video.
+
+3. You can drag several videos on at once.
+
+Nothing gets installed. Nothing runs in the background. Delete
+the folder and it's completely gone.
+
+
+THE TWO VERSIONS
+----------------
+Video to GIF.bat        Normal. 15 fps, max 640px wide.
+                        Good for sharing - reasonable file size.
+
+Video to GIF (HQ).bat   High quality. 30 fps, max 1000px wide,
+                        maximum quality. Much smoother and
+                        sharper, but the files get BIG fast.
+                        Best for clips of a few seconds.
+                        Saves as "yourvideo HQ.gif" so it won't
+                        overwrite the normal one.
+
+Neither one ever upscales - a small video stays its own size.
+
+
+IF THE GIF IS TOO BIG
+---------------------
+Open the .bat in Notepad (right-click > Edit or Open with >
+Notepad). Near the top you'll see:
+
+    set "FPS=15"
+    set "WIDTH=640"
+
+Lower WIDTH first - it's the biggest lever on file size.
+Lowering FPS helps too (10 looks fine for a lot of clips).
+Save, and drag your video on again.
+
+
+"WINDOWS PROTECTED YOUR PC"
+---------------------------
+Windows SmartScreen sometimes warns about .bat files that came
+from the internet. Click "More info" then "Run anyway". You can
+open either .bat in Notepad first if you want to see exactly
+what it does - it's about 70 lines of plain text.
+
+
+WHAT'S ACTUALLY IN HERE
+-----------------------
+tools\ffmpeg.exe   pulls still frames out of the video
+tools\gifski.exe   turns those frames into a really good GIF
+
+Both are free, open-source tools. The .bat files just glue them
+together. See LICENSES.txt.
