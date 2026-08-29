@@ -1,6 +1,6 @@
-<img src="banner.svg" alt="Canondorf's Free High Quality MP4 to GIF" width="100%">
+<img src="banner.svg" alt="Canonheim's Free High Quality MP4 to GIF" width="100%">
 
-# Canondorf's Free High Quality MP4 to GIF
+# Canonheim's Free High Quality MP4 to GIF
 
 Drag a video onto a file. A really good GIF shows up next to it. That's the whole tool.
 

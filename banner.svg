@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="Canondorf's Free High Quality MP4 to GIF">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="Canonheim's Free High Quality MP4 to GIF">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#12141c"/>
@@ -14,7 +14,7 @@
   <rect width="1280" height="4" fill="url(#accent)"/>
 
   <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
-    <text x="80" y="118" fill="#8b93a8" font-size="24" letter-spacing="6">CANONDORF'S FREE</text>
+    <text x="80" y="118" fill="#8b93a8" font-size="24" letter-spacing="6">CANONHEIM'S FREE</text>
     <text x="80" y="188" fill="#f4f6fb" font-size="66" font-weight="700">High Quality MP4 to GIF</text>
     <text x="80" y="236" fill="#8b93a8" font-size="24">Drag a video onto it. Get a really good GIF. No install.</text>
   </g>

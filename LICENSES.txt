@@ -1,8 +1,8 @@
 THIRD-PARTY TOOLS BUNDLED WITH THIS RELEASE
 ===========================================
 
-Canondorf's Free High Quality MP4 to GIF
-https://github.com/CptCanondorf/CanondorfsFreeHighQualityMP4toGIFmaker
+Canonheim's Free High Quality MP4 to GIF
+https://github.com/Canonheim/CanonheimsFreeHighQualityMP4toGIFmaker
 
 The two .bat scripts are MIT licensed. See LICENSE.
 
